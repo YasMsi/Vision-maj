@@ -11,7 +11,7 @@ Vision est un lecteur : l'app ne contient aucune chaîne ni aucun abonnement.
 | Mac avec puce Apple (M1, M2, M3…) | MK1 | [Vision-Mac.zip](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Mac.zip) |
 | Mac avec puce Intel | MK1 macOS 12 | [Vision-Mac-macOS12.zip](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Mac-macOS12.zip) |
 | Boîtier ou télé Android TV / Google TV | MK2 | [Vision-TV.apk](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-TV.apk) ou [installateur pour Mac](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-TV-Mac.zip) |
-| Télé Samsung de 2019 ou plus récente | MK3 (en test) | [Vision-Samsung.wgt](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Samsung.wgt) |
+| Télé Samsung de 2019 ou plus récente | MK3 | [Vision-Samsung.wgt](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Samsung.wgt) |
 | iPhone | MK4 | Bientôt |
 
 ---
@@ -39,11 +39,11 @@ Vision est un lecteur : l'app ne contient aucune chaîne ni aucun abonnement.
 - **Installer :** le plus simple est l'installateur pour Mac, avec son guide pas à pas. Sinon, copier `Vision-TV.apk` sur l'appareil et l'ouvrir.
 - **Mises à jour :** proposées dans l'app.
 
-## MK3 : télés Samsung (en test)
+## MK3 : télés Samsung
 
 - **Il faut :** une télé Samsung de 2019 ou plus récente (Tizen 5.0 ou plus).
 - **Ne marche pas sur :** les télés Samsung de 2018 et avant.
-- **Prévue pour :** Samsung UE43RU7020W. Pas encore testée sur une vraie télé.
+- **Testé sur :** Samsung UE43RU7020W (2019).
 - **Installer :** depuis un ordinateur, avec l'outil gratuit [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases). Chaque télé doit être autorisée séparément.
 - **Mises à jour :** à refaire avec Apps2Samsung.
 

@@ -12,8 +12,8 @@ Vision est un lecteur : l'app ne contient aucune chaîne ni aucun abonnement.
 | Mac avec puce Intel | MK1 macOS 12 | [Vision-Mac-macOS12.zip](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Mac-macOS12.zip) |
 | Boîtier ou télé Android TV / Google TV | MK2 | [Vision-TV.apk](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-TV.apk) ou [installateur pour Mac](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-TV-Mac.zip) |
 | Télé Samsung de 2019 ou plus récente | MK3 | [Vision-Samsung.wgt](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-Samsung.wgt) |
-| iPhone | MK4 | [Vision-MK4.ipa](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-MK4.ipa) |
-| iPad | MK6 | [Vision-MK6.ipa](https://github.com/YasMsi/Vision-maj/releases/latest/download/Vision-MK6.ipa) |
+| iPhone | MK4 | [Vision-MK4.ipa](https://github.com/YasMsi/Vision-maj/raw/main/iphone-ipad/Vision-MK4.ipa) |
+| iPad | MK6 | [Vision-MK6.ipa](https://github.com/YasMsi/Vision-maj/raw/main/iphone-ipad/Vision-MK6.ipa) |
 
 ---
 
